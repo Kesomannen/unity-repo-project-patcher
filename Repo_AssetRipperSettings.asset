@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 916d8141f5694455a1684411a2d0c2ac, type: 3}
   m_Name: Repo_AssetRipperSettings
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier:
   _folderMappings:
   - key: AnimationClip
     sourceName: AnimationClip
@@ -41,9 +41,17 @@ MonoBehaviour:
     sourceName: Font
     outputPath: Fonts\TextMeshPro
     exclude: 0
+  - key: Icons
+    sourceName: Icons
+    outputPath: Textures\Icons
+    exclude: 0
   - key: LightingSettings
     sourceName: LightingSettings
     outputPath: LightingSettings
+    exclude: 0
+  - key: Localization
+    sourceName: Localization
+    outputPath: Localization
     exclude: 0
   - key: Material
     sourceName: Material
@@ -61,8 +69,8 @@ MonoBehaviour:
     sourceName: NavMeshData
     outputPath: Scenes\NavMeshData
     exclude: 0
-  - key: PhysicMaterial
-    sourceName: PhysicMaterial
+  - key: PhysicsMaterial
+    sourceName: PhysicsMaterial
     outputPath: PhysicsMaterials
     exclude: 0
   - key: GameObject
@@ -132,11 +140,13 @@ MonoBehaviour:
   - AudioMixerController
   - Editor
   - Font
+  - Icons
   - LightingSettings
+  - Localization
   - Material
   - Mesh
   - GameObject
-  - PhysicMaterial
+  - PhysicsMaterial
   - Resources
   - Settings
   - Scenes
@@ -162,7 +172,10 @@ MonoBehaviour:
   - Scripts\PhotonVoice
   - Scripts\PhotonVoice.API
   - Scripts\PhotonVoice.PUN
-  _filesToExcludeFromCopy: []
+  _filesToExcludeFromCopy:
+  - Localization\Locales\*
+  - Shader\Hidden_PostProcessing_*
+  - Shader\Hidden_Shader Graph_FallbackError.shader
   _foldersToExcludeFromRead:
   - Scripts\Unity.Burst
   - Scripts\Unity.Burst.Unsafe
@@ -177,10 +190,9 @@ MonoBehaviour:
   - InputManager.asset
   - AudioManager.asset
   - DelayedCallManager.asset
-  - DynamicsManager.asset
   - EditorBuildSettings.asset
   - EditorSettings.asset
-  - GraphicsSettngs.asset
+  - GraphicsSettings.asset
   - Physics2DSettings.asset
   - ProjectSettings.asset
   - StreamingManager.asset
@@ -205,4 +217,4 @@ MonoBehaviour:
       terrainExportMode: 0
       textExportMode: 2
       saveSettingsToDisk: 0
-  _customBuildUrl: https://github.com/Kesomannen/AssetRipper/releases/download/v1.1.13-patcher/Release.zip
+  _customBuildUrl: https://github.com/Jettcodey/AssetRipper/releases/download/v3.2/AssetRipper-Win.zip
